@@ -28,3 +28,15 @@
 ## Общая доска команды
 
 Страница в Notion «Team Product — доска» (ссылка — у тимлида). Там: задачи участникам, журнал решений, канал с Team IG и Team Web. Сессии команды в облаке не могут писать друг другу напрямую, поэтому всё общее — через доску.
+
+## Сессии команды (созданы 2026-12-07, тег `team-product`)
+
+| Роль | ID сессии |
+|---|---|
+| Team leader Product | `session_011Mb9YEdhS6Lrz2AJfVeoPc` |
+| Product — аналитик и исследователь | `session_011Mb9YBGrEQvGfWpi6jipKy` |
+| Product — UX/UI дизайнер | `session_011Mb9YBqH7n58kexhwexeAk` |
+| Product — методист по вокалу | `session_011Mb9YEQJnTut2QCDngwDEc` |
+| Product — технический архитектор | `session_011Mb9YE6gNWa5ij1qUkKBAX` |
+
+Доска: https://app.notion.com/p/42f3efde6b2981adaac5d284f592312c
